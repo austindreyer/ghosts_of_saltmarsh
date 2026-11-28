@@ -33,8 +33,8 @@
 	3. Gravedigger half orc 
 ## The Three Taverns and Owners
 1. The Snapping line tavern (Hanna Rist - Owner)
-		1. Claw wine (specialty food, and aquired taste)
-		2. Bulit from hulls of old ships
+		1. Claw wine (specialty food, and acquired taste)
+		2. Built from hulls of old ships
 		3. Smells like fish 
 		4. Sailors and travelers  
 2. Wicker Goat (Lankus Kurrid - Owner)
@@ -58,8 +58,6 @@
 	1. Tanner and Furrier 
 4. Jilar Kanklesten (gnome)
 	1. Carpenters' guildmaster
-5. Pippin Fairbarn (dwarf)
-	1. Cooper
 6. Winston (hafling)
 	1. General store owner
 ## Other NPCs
